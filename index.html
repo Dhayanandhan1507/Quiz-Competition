@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Competition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Quiz Competition</h2>
+
+        <div id="quiz-box">
+            <div class="question" id="question"></div>
+
+            <div class="options">
+                <button onclick="checkAnswer(0)" id="opt0"></button>
+                <button onclick="checkAnswer(1)" id="opt1"></button>
+                <button onclick="checkAnswer(2)" id="opt2"></button>
+                <button onclick="checkAnswer(3)" id="opt3"></button>
+            </div>
+        </div>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
